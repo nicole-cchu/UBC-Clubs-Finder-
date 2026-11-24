@@ -1,6 +1,6 @@
 {
   "generated_from": "https://amsclubs.ca/all-clubs/",
-  "generated_at": "2026-11-10T00:35:40Z",
+  "generated_at": "2026-11-24T03:11:26Z",
   "clubs": [
     {
       "name": "AMS Barista Club at UBC",
@@ -85,6 +85,12 @@
       "category": "Athletic",
       "description": "Friends of Médecins Sans Frontières (FoMSF) UBC is a non-profit, student run organization which supports the work of MSF/Doctors Without Borders. There are numerous FoMSF branches all across Canada, including here in BC at the University of British Columbia. We support MSF through our Advo",
       "url": "https://amsclubs.ca/friends-of-msf/"
+    },
+    {
+      "name": "Hong Kong Students' Association",
+      "category": "Athletic",
+      "description": "UBC HKSA serves as a dynamic student-run social club, focusing on fostering a close-knit community among students by facilitating various socials, networking, and charity events. Established to provide a place of home away from home for students from Hong Kong, HKSA has since developed into an inclu",
+      "url": "https://amsclubs.ca/hong-kong-students-association/"
     },
     {
       "name": "Mechanical Engineering Club",
@@ -513,6 +519,12 @@
       "url": "https://amsclubs.ca/twilight/"
     },
     {
+      "name": "UBC Chinese Students and Scholars Association",
+      "category": "Cultural",
+      "description": "6133 University Blvd. UBC Campus Vancouver BC, V6T 1Z1",
+      "url": "https://amsclubs.ca/chinese-students-and-scholars-association/"
+    },
+    {
       "name": "UBC Club HK",
       "category": "Cultural",
       "description": "Immerse yourself in Hong Kong culture here with us at UBC.\r\nWe hope to connect people through the interest in learning the culture of Hong Kong.",
@@ -535,12 +547,6 @@
       "category": "Cultural",
       "description": "Welcome to the Hanfu Culture Club at UBC, where tradition meets modernity! At our club, you'll have the unique opportunity to immerse yourself in the rich heritage of Hanfu—traditional Chinese clothing that spans thousands of years of history. Whether you're new to Hanfu or a seasoned enthusiast,",
       "url": "https://amsclubs.ca/vancouver-hanfu-culture-association/"
-    },
-    {
-      "name": "AMS Calisthenics and Body Improvement Club at UBC",
-      "category": "Recreational",
-      "description": "Our goal is to encourage students of all fitness levels to work out in a fun and accessible way through calisthenics!",
-      "url": "https://amsclubs.ca/calisthenics-and-body-improvement/"
     },
     {
       "name": "AMS Ice Cream Club at UBC",
@@ -569,7 +575,7 @@
     {
       "name": "UBC Chess Club",
       "category": "Recreational",
-      "description": "Are you a Chess Fan? New to the game? A Grand Master? We are the place! \r\nFor everyone on campus, or off, interested in chess, come check us out!\r\nPlease note the our meeting tomorrow (Nov. 9th) is CANCELED! Enjoy your reading break!",
+      "description": "Are you a Chess Fan? New to the game? A Grand Master? We are the place! \r\nFor everyone on campus, or off, interested in chess, come check us out!\r\nWe will be having a general meeting on November 30th at Nest room 2311 from 7 to 8 pm (last hour of meet). All active members are encouraged to attend!!",
       "url": "https://amsclubs.ca/chess-club/"
     },
     {
@@ -1035,12 +1041,6 @@
       "url": "https://amsclubs.ca/amnesty-international/"
     },
     {
-      "name": "Association of Canadian Archivists Student Chapter",
-      "category": "Technology",
-      "description": "Association of Canadian Archivist UBC Student Chapter (ACA@UBC) is the official student chapter of the national professional association for archivists. The chapter exists to connect students enrolled in the graduate program to the larger professional field and strive to connect the graduate student",
-      "url": "https://amsclubs.ca/association-of-canadian-archivists/"
-    },
-    {
       "name": "Biochemistry Student Association (BSA)",
       "category": "Technology",
       "description": "The Biochemistry Student Association (BSA) is a departmental club aiming to help support the unique and diverse needs of undergraduate biochemistry students at UBC. As a club, BSA’s goal is “to meet the unique needs of UBC Biochemistry students and work in conjunction with the biochemistry facu",
@@ -1057,6 +1057,12 @@
       "category": "Technology",
       "description": "Catholic Christian Outreach (CCO) is a Catholic movement raising up Christ-centered, spirit-filled leaders to evangelize the world one person at a time.\r\nCCO's mission, rooted on university campuses, includes alumni, parishes, dioceses, and other key Church and global partners.\r\n___\r\nHey and welcome",
       "url": "https://amsclubs.ca/catholic-christian-outreach/"
+    },
+    {
+      "name": "Cellular, Anatomical, and Physiological Sciences Student Association",
+      "category": "Technology",
+      "description": "CAPSSA supports all students studying or interested in the Cellular, Anatomical and Physiological Sciences program through academic, professional, and social initiatives, and is open to all students to join. Our objective is to foster community and help students explore careers in a variety of field",
+      "url": "https://amsclubs.ca/capssa/"
     },
     {
       "name": "Chabad UBC",
@@ -1109,7 +1115,7 @@
     {
       "name": "Georox",
       "category": "Technology",
-      "description": "GeoRox is an undergraduate club representing all Geological Engineering students at UBC. Our club is one of the oldest at UBC and represents one of the founding programs within the University. GeoRox is a very active student group, both within the Earth, Ocean, and Atmospheric Sciences (EOAS) department and the Engineering Faculty. We proudly run annual events such as the Alumni Dinner, Distinguished Lecture, Geotechnical Engineering Competition (GEC), ‘On the Rox,’ and ‘Christmas in March.’ We also organize education field trips, a peer mentorship program, as well as many industry networking opportunities. GeoRox is one of the most active participants in Intramural Sports at UBC and consistently competes in E-WEEK.",
+      "description": "Welcome to the GeoRox webpage!\r\nGeoRox is an undergraduate club representing all Geological Engineering students at UBC. Our club is one of the oldest at UBC and represents one of the founding programs within the University. GeoRox is a very active student group, both within the Earth, Ocean, and At",
       "url": "https://amsclubs.ca/georox/"
     },
     {
@@ -1431,9 +1437,15 @@
       "url": "https://amsclubs.ca/students-for-partners-in-health-canada/"
     },
     {
-      "name": "UBC Supply Chain and Operations Association",
+      "name": "UBC Supply Chain & Operations Association",
       "category": "Technology",
       "description": "6133 University Blvd. UBC Campus Vancouver BC, V6T 1Z1",
+      "url": "https://amsclubs.ca/supply-chain-operations/"
+    },
+    {
+      "name": "UBC Supply Chain and Operations Association",
+      "category": "Technology",
+      "description": "1234 Sample Street vancouver , BC",
       "url": "https://amsclubs.ca/supply-chain-and-operations-association/"
     },
     {
@@ -1653,12 +1665,6 @@
       "url": "https://amsclubs.ca/skateboard-club/"
     },
     {
-      "name": "AMS Student Energy at UBC",
-      "category": "Other",
-      "description": "6133 University Blvd. UBC Campus Vancouver BC, V6T 1Z1",
-      "url": "https://amsclubs.ca/student-energy/"
-    },
-    {
       "name": "AMS UBCROBOMASTER @ UBC",
       "category": "Other",
       "description": "6133 University Blvd. UBC Campus Vancouver BC, V6T 1Z1",
@@ -1679,7 +1685,7 @@
     {
       "name": "Beads and Crafts",
       "category": "Other",
-      "description": "UBC Beads & Crafts Club holds bi-weekly workshops where you can make fun DIY jewelry, coffee cozies, phone charms, and more!\r\nNo skills or tools required: We provide all the materials, instructions, and help needed to make your very own craft creation!",
+      "description": "UBC Beads & Crafts Club holds bi-weekly workshops where you can make fun DIY jewelry, coffee cozies, phone charms, and more!\r\nNo skills or tools required: We provide all the materials, instructions, and help needed to make your very own craft creation!\r\n--------------------\r\nWhat is up Crafters",
       "url": "https://amsclubs.ca/beads-and-crafts/"
     },
     {
