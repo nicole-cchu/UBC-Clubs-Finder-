@@ -1,6 +1,6 @@
 {
   "generated_from": "https://amsclubs.ca/all-clubs/",
-  "generated_at": "2026-11-24T03:11:26Z",
+  "generated_at": "2026-12-01T07:31:37Z",
   "clubs": [
     {
       "name": "AMS Barista Club at UBC",
@@ -143,7 +143,7 @@
     {
       "name": "UBC Esports Association",
       "category": "Athletic",
-      "description": "The UBC Esports Association is a non-profit, student run organization based out of the University of British Columbia. Our vision is to foster an inclusive esports community in the Greater Vancouver area. We offer events such as competitive tournaments, social events, celebrity meetups, and more!",
+      "description": "The UBC Esports Association is the largest gaming club at UBC, fostering a welcoming and inclusive esports community across Greater Vancouver. We host casual in-houses, competitive tournaments, and social events for gamers. Come play games with us in the Gaming Lounge, hang out in our Discord, or vi",
       "url": "https://amsclubs.ca/esports-association/"
     },
     {
@@ -549,6 +549,12 @@
       "url": "https://amsclubs.ca/vancouver-hanfu-culture-association/"
     },
     {
+      "name": "AMS Calisthenics and Body Improvement Club at UBC",
+      "category": "Recreational",
+      "description": "Our goal is to encourage students of all fitness levels to work out in a fun and accessible way through calisthenics!",
+      "url": "https://amsclubs.ca/calisthenics-and-body-improvement/"
+    },
+    {
       "name": "AMS Ice Cream Club at UBC",
       "category": "Recreational",
       "description": "Welcome to the Ice Cream Club, where every scoop brings us closer together! At our university, we believe that life is sweeter when shared with friends. Join us for a delightful mix of fun and relaxation as we indulge in our favorite frozen treats while enjoying social events, game nights, and ice c",
@@ -685,6 +691,12 @@
       "category": "Business",
       "description": "The UBC Sports Business Association (UBCSBA) is a student-led organization founded in 2024 aimed to connect UBC students with the dynamic world of sports business. Sparked by a shared passion and a lack of student-facing resources in this space, UBCSBA was created to bridge the gap between the class",
       "url": "https://amsclubs.ca/sports-business/"
+    },
+    {
+      "name": "UBC Supply Chain & Operations Association",
+      "category": "Business",
+      "description": "UBC Supply Chain & Operations Association (SCOA) is the official student-led undergraduate association for the Operations & Logistics (OpLog) and Global Supply Chain & Logistics Management (GSCLM) specializations at UBC Sauder School of Business. Governed by the Alma Mater Society and th",
+      "url": "https://amsclubs.ca/supply-chain-operations/"
     },
     {
       "name": "University of British Columbia Marketing Association",
@@ -1039,6 +1051,12 @@
       "category": "Technology",
       "description": "Amnesty International UBC is an AMS club that promotes awareness of human rights around the UBC campus and the Vancouver community.  We focus on letter-writing campaigns and fostering community knowledge and dialogue.\r\nOnce you join the club via CampusBase, you must also fill out this form, and pay",
       "url": "https://amsclubs.ca/amnesty-international/"
+    },
+    {
+      "name": "Association of Canadian Archivists Student Chapter",
+      "category": "Technology",
+      "description": "Association of Canadian Archivist UBC Student Chapter (ACA@UBC) is the official student chapter of the national professional association for archivists. The chapter exists to connect students enrolled in the graduate program to the larger professional field and strive to connect the graduate student",
+      "url": "https://amsclubs.ca/association-of-canadian-archivists/"
     },
     {
       "name": "Biochemistry Student Association (BSA)",
@@ -1435,18 +1453,6 @@
       "category": "Technology",
       "description": "64 - 2357 Main Mall V6T 1Z4 Vancouver, BC",
       "url": "https://amsclubs.ca/students-for-partners-in-health-canada/"
-    },
-    {
-      "name": "UBC Supply Chain & Operations Association",
-      "category": "Technology",
-      "description": "6133 University Blvd. UBC Campus Vancouver BC, V6T 1Z1",
-      "url": "https://amsclubs.ca/supply-chain-operations/"
-    },
-    {
-      "name": "UBC Supply Chain and Operations Association",
-      "category": "Technology",
-      "description": "1234 Sample Street vancouver , BC",
-      "url": "https://amsclubs.ca/supply-chain-and-operations-association/"
     },
     {
       "name": "UBC Tamil Student Association",
